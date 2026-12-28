@@ -1,0 +1,208 @@
+{
+  "colors": {
+    "background-app": "#1B2A59",
+    "background-space": "#121C3B",
+    "background-surface": "#FFFFFF",
+    "background-card": "#FFFFFF",
+    "background-envelope": "#FFFDF5",
+    "background-drawer": "#3D2B1F",
+    "text-primary": "#FFFFFF",
+    "text-dark": "#1E293B",
+    "text-muted": "#64748B",
+    "accent-yellow": "#FFDE43",
+    "accent-blue": "#2855C7",
+    "accent-sky": "#70B4F8",
+    "accent-pink": "#FF8DA1",
+    "accent-purple": "#A855F7",
+    "accent-orange": "#FB923C",
+    "accent-gold": "#F59E0B",
+    "accent-flame": "#FF5722",
+    "border-dark": "#1E293B",
+    "border-light": "#E2E8F0"
+  },
+  "cssVariables": {
+    "--content-max-width": "540px",
+    "--nav-height": "0px",
+    "--tabbar-height": "0px",
+    "--safe-bottom": "env(safe-area-inset-bottom, 16px)",
+    "--bg-starfield-gradient": "radial-gradient(ellipse at 50% 25%, #2A4880 0%, #1B2A59 55%, #101B38 100%)",
+    "--paper-shadow": "3px 4px 0px #1E293B",
+    "--paper-shadow-hover": "4px 6px 0px #1E293B",
+    "--handdrawn-stroke-width": "2.5px",
+    "--handdrawn-stroke-color": "#1E293B",
+    "--card-radius": "20px",
+    "--capsule-radius": "9999px"
+  },
+  "typography-language": {
+    "display": {
+      "family": "Quicksand",
+      "purpose": "Playful rounded numbers, celebratory headings, password pin digits and key English badges",
+      "coverage": "Latin, Latin-ext",
+      "weights": [
+        600,
+        700
+      ],
+      "source": "https://fonts.googleapis.com/css2?family=Quicksand:wght@600;700&display=swap",
+      "fallback": "\"Quicksand\", ui-rounded, \"Hiragino Maru Gothic ProN\", \"PingFang SC\", sans-serif"
+    },
+    "body": {
+      "family": "System Sans",
+      "purpose": "Main storytelling copy, handwritten letters, clue dialogues, labels and interactive cards",
+      "coverage": "Latin, CJK",
+      "weights": [
+        400,
+        500,
+        600,
+        700
+      ],
+      "source": "system",
+      "fallback": "-apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif"
+    }
+  },
+  "typography": {
+    "roles": {
+      "display": {
+        "font-family": "\"Quicksand\", ui-rounded, \"Hiragino Maru Gothic ProN\", \"PingFang SC\", sans-serif",
+        "font-size": "clamp(32px, 5vw, 48px)",
+        "font-weight": "700",
+        "line-height": "1.15",
+        "letter-spacing": "-0.02em"
+      },
+      "h1": {
+        "font-family": "\"Quicksand\", ui-rounded, \"Hiragino Maru Gothic ProN\", \"PingFang SC\", sans-serif",
+        "font-size": "clamp(24px, 4vw, 32px)",
+        "font-weight": "700",
+        "line-height": "1.25",
+        "letter-spacing": "-0.01em"
+      },
+      "h2": {
+        "font-family": "\"Quicksand\", ui-rounded, \"Hiragino Maru Gothic ProN\", \"PingFang SC\", sans-serif",
+        "font-size": "clamp(20px, 3vw, 24px)",
+        "font-weight": "600",
+        "line-height": "1.3",
+        "letter-spacing": "0"
+      },
+      "h3": {
+        "font-family": "\"Quicksand\", -apple-system, BlinkMacSystemFont, \"PingFang SC\", sans-serif",
+        "font-size": "18px",
+        "font-weight": "600",
+        "line-height": "1.4",
+        "letter-spacing": "0"
+      },
+      "body": {
+        "font-family": "-apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif",
+        "font-size": "15px",
+        "font-weight": "400",
+        "line-height": "1.6",
+        "letter-spacing": "0"
+      },
+      "body-lg": {
+        "font-family": "-apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif",
+        "font-size": "17px",
+        "font-weight": "500",
+        "line-height": "1.5",
+        "letter-spacing": "0"
+      },
+      "caption": {
+        "font-family": "-apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif",
+        "font-size": "13px",
+        "font-weight": "400",
+        "line-height": "1.4",
+        "letter-spacing": "0.01em"
+      },
+      "utility": {
+        "font-family": "\"Quicksand\", -apple-system, BlinkMacSystemFont, \"PingFang SC\", sans-serif",
+        "font-size": "14px",
+        "font-weight": "600",
+        "line-height": "1.2",
+        "letter-spacing": "0.02em"
+      }
+    }
+  },
+  "spacing": {
+    "spacing-micro": "4px",
+    "spacing-tight": "8px",
+    "spacing-snug": "12px",
+    "spacing-base": "16px",
+    "spacing-comfortable": "24px",
+    "spacing-loose": "32px",
+    "spacing-section": "48px",
+    "spacing-section-y": "64px",
+    "spacing-macro": "80px"
+  },
+  "accessibility": {
+    "contrast_pairs": [
+      {
+        "usage": "text.on-app",
+        "foreground": "--text-primary",
+        "background": "--background-app",
+        "content_kind": "text",
+        "font_size_px": 16,
+        "font_weight": 400
+      },
+      {
+        "usage": "text.on-card",
+        "foreground": "--text-dark",
+        "background": "--background-card",
+        "content_kind": "text",
+        "font_size_px": 15,
+        "font_weight": 400
+      },
+      {
+        "usage": "text.on-yellow-capsule",
+        "foreground": "--text-dark",
+        "background": "--accent-yellow",
+        "content_kind": "text",
+        "font_size_px": 14,
+        "font_weight": 600
+      },
+      {
+        "usage": "text.on-blue-action",
+        "foreground": "--text-primary",
+        "background": "--accent-blue",
+        "content_kind": "text",
+        "font_size_px": 16,
+        "font_weight": 600
+      },
+      {
+        "usage": "text.on-pink-card",
+        "foreground": "--text-dark",
+        "background": "--accent-pink",
+        "content_kind": "text",
+        "font_size_px": 15,
+        "font_weight": 500
+      },
+      {
+        "usage": "text.muted-on-card",
+        "foreground": "--text-muted",
+        "background": "--background-card",
+        "content_kind": "text",
+        "font_size_px": 13,
+        "font_weight": 400
+      },
+      {
+        "usage": "envelope.text",
+        "foreground": "--text-dark",
+        "background": "--background-envelope",
+        "content_kind": "text",
+        "font_size_px": 15,
+        "font_weight": 400
+      },
+      {
+        "usage": "ui.handdrawn-border",
+        "foreground": "--border-dark",
+        "background": "--background-app",
+        "content_kind": "ui_component"
+      }
+    ]
+  },
+  "visual-signature": {
+    "theme-name": "Momo Birthday Quest (通关制生日互动网站)",
+    "rendering-engine": "Pure 2D HTML/SVG/Canvas stack with GSAP/CSS animations. Mobile-first responsive card/stage layout.",
+    "signature-canvas": "Deep twilight cosmic blue with twinkling SVG star clusters, soft nebula glow, and gentle paper grain.",
+    "handdrawn-aesthetic": "Chunky dark slate outlines (#1E293B, 2.5px), soft wobbly sticker borders, and solid hard offset shadows (3px 4px 0px #1E293B).",
+    "capsule-tags": "Vibrant lemon-yellow (#FFDE43) rounded capsule badges with dark text, conveying level tags, hints, and dialogue bubbles.",
+    "interactive-metaphors": "Realistic and playful tactile interactions: numeric keypad typewriter lock, peek-inside photo drawers, realistic physics/particle fireworks, scratch-off silver card, 7 candles blow/tap extinguish.",
+    "audio-control": "Gentle, non-intrusive sound unlocked strictly after the user taps the entrance letter."
+  }
+}
